@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>TXD & DFF Explorer</title>
+    <style>
+        body { margin: 0; background: #1a1a1a; color: white; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        #viewer { width: 100vw; height: 70vh; }
+        #controls { padding: 20px; height: 30vh; overflow-y: auto; background: #252525; border-top: 1px solid #444; }
+        .btn-upload { background: #007aff; border: none; padding: 12px 20px; border-radius: 8px; color: white; font-weight: bold; width: 100%; }
+    </style>
+</head>
+<body>
+
+    <div id="viewer"></div> <!-- Onde o modelo 3D aparecerá -->
+
+    <div id="controls">
+        <h3>Explorador de Arquivos</h3>
+        <input type="file" id="fileInput" accept=".dff,.txd" multiple class="btn-upload">
+        <div id="fileInfo">
+            <p>Selecione um arquivo .dff e suas texturas .txd</p>
+        </div>
+    </div>
+
+    <!-- Importando Three.js via CDN -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
